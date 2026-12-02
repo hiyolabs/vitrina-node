@@ -1,0 +1,150 @@
+{
+  "backgroundAudio" : {
+    "isEnabled" : true,
+    "streamURL" : "https:\/\/radio.example.com\/live\/stream.m3u?quality=high",
+    "volume" : 0.45
+  },
+  "defaultTransition" : {
+    "curve" : "easeInOut",
+    "duration" : 0.6,
+    "edge" : "trailing",
+    "style" : "fade"
+  },
+  "id" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+  "name" : "Витрина · مرحبا",
+  "portrait" : true,
+  "slides" : [
+    {
+      "content" : {
+        "color" : {
+          "hex" : "1F2933"
+        }
+      },
+      "duration" : 5,
+      "id" : "A0000000-0000-4000-8000-000000000001",
+      "matchesMediaDuration" : false,
+      "showsTitle" : false,
+      "title" : "Открыто"
+    },
+    {
+      "content" : {
+        "symbol" : {
+          "hex" : "3E7BFA",
+          "name" : "sparkles"
+        }
+      },
+      "duration" : 7.5,
+      "id" : "A0000000-0000-4000-8000-000000000002",
+      "matchesMediaDuration" : false,
+      "showsTitle" : true,
+      "title" : "Новинки",
+      "transition" : {
+        "curve" : "easeIn",
+        "duration" : 0.8,
+        "edge" : "leading",
+        "style" : "push"
+      }
+    },
+    {
+      "content" : {
+        "media" : {
+          "_0" : {
+            "assetID" : "1B2C3D4E-5F60-4718-9A2B-3C4D5E6F7081",
+            "backgroundHex" : "FFFFFF",
+            "fill" : "fit",
+            "isMuted" : true,
+            "kind" : "image",
+            "loops" : true
+          }
+        }
+      },
+      "duration" : 10,
+      "id" : "A0000000-0000-4000-8000-000000000003",
+      "matchesMediaDuration" : false,
+      "previousMedia" : {
+        "assetID" : "7A8B9C0D-1E2F-4A3B-8C4D-5E6F7A8B9C0D",
+        "backgroundHex" : "FFFFFF",
+        "fill" : "fit",
+        "isMuted" : true,
+        "kind" : "image",
+        "loops" : true
+      },
+      "showsTitle" : true,
+      "title" : "Фото целиком",
+      "transition" : {
+        "curve" : "easeOut",
+        "duration" : 1.2,
+        "edge" : "top",
+        "style" : "slide"
+      }
+    },
+    {
+      "content" : {
+        "media" : {
+          "_0" : {
+            "assetID" : "2C3D4E5F-6071-4829-AB3C-4D5E6F708192",
+            "backgroundHex" : "000000",
+            "fill" : "fill",
+            "isMuted" : false,
+            "kind" : "video",
+            "loops" : false
+          }
+        }
+      },
+      "duration" : 30,
+      "id" : "A0000000-0000-4000-8000-000000000004",
+      "matchesMediaDuration" : true,
+      "showsTitle" : true,
+      "title" : "Ролик со звуком",
+      "transition" : {
+        "curve" : "linear",
+        "duration" : 0.4,
+        "edge" : "bottom",
+        "style" : "blur"
+      }
+    },
+    {
+      "content" : {
+        "media" : {
+          "_0" : {
+            "assetID" : "3D4E5F60-7182-4930-BC4D-5E6F708192A3",
+            "backgroundHex" : "111111",
+            "fill" : "fill",
+            "isMuted" : true,
+            "kind" : "video",
+            "loops" : true
+          }
+        }
+      },
+      "duration" : 12,
+      "id" : "A0000000-0000-4000-8000-000000000005",
+      "matchesMediaDuration" : false,
+      "showsTitle" : true,
+      "title" : "Ролик без звука",
+      "transition" : {
+        "curve" : "spring",
+        "duration" : 0.5,
+        "edge" : "trailing",
+        "style" : "scale"
+      }
+    },
+    {
+      "content" : {
+        "color" : {
+          "hex" : "E5484D"
+        }
+      },
+      "duration" : 3,
+      "id" : "A0000000-0000-4000-8000-000000000006",
+      "matchesMediaDuration" : false,
+      "showsTitle" : true,
+      "title" : "Скоро увидимся",
+      "transition" : {
+        "curve" : "easeInOut",
+        "duration" : 0.6,
+        "edge" : "trailing",
+        "style" : "none"
+      }
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "accepted" : [
+    {
+      "code" : "ABC123",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1"
+    },
+    {
+      "code" : "ABC123",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1&b=dropbox"
+    },
+    {
+      "backend" : "googleDrive",
+      "code" : "ABC123",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "VITRINA:\/\/PAIR?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1&b=googleDrive"
+    },
+    {
+      "backend" : "cloudKit",
+      "code" : "ABC123",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "  vitrina:\/\/pair?v=1&b=cloudKit&c=ABC123&s=5c1e3a70-0b5d-4f2c-9a61-2d7e8f904a11\n"
+    },
+    {
+      "backend" : "localNode",
+      "code" : "ABC123",
+      "nodeFingerprint" : "A1B2C3D4",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1&b=localNode&n=a1b2-c3d4"
+    },
+    {
+      "backend" : "localNode",
+      "code" : "ABC123",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1&b=localNode&n=not-hex"
+    }
+  ],
+  "built" : [
+    {
+      "code" : "AB3K9Z",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=AB3K9Z&v=1"
+    },
+    {
+      "backend" : "googleDrive",
+      "code" : "AB3K9Z",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=AB3K9Z&v=1&b=googleDrive"
+    },
+    {
+      "backend" : "cloudKit",
+      "code" : "AB3K9Z",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=AB3K9Z&v=1&b=cloudKit"
+    },
+    {
+      "backend" : "localNode",
+      "code" : "AB3K9Z",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=AB3K9Z&v=1&b=localNode"
+    },
+    {
+      "backend" : "localNode",
+      "code" : "AB3K9Z",
+      "nodeFingerprint" : "A1B2C3D4",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "url" : "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=AB3K9Z&v=1&b=localNode&n=A1B2C3D4"
+    }
+  ],
+  "rejected" : [
+    "https:\/\/example.com\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=1",
+    "vitrina:\/\/pair?c=ABC123&v=1",
+    "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&v=1",
+    "vitrina:\/\/pair?s=not-a-uuid&c=ABC123&v=1",
+    "vitrina:\/\/pair?s=5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11&c=ABC123&v=2"
+  ]
+}

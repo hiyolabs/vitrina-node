@@ -1,0 +1,34 @@
+{
+  "id": "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+  "name": "Значения из будущей версии",
+  "defaultTransition": {
+    "style": "cube",
+    "edge": "diagonal",
+    "duration": 0.8,
+    "curve": "bounce"
+  },
+  "slides": [
+    {
+      "id": "6C1D6D3E-9C4C-4C3D-9E6E-2E5B2C1D6D3E",
+      "title": "Новый режим кадра и свой переход",
+      "content": {
+        "media": {
+          "_0": {
+            "assetID": "A1B2C3D4-E5F6-4A7B-8C9D-0E1F2A3B4C5D",
+            "kind": "image",
+            "fill": "stretch",
+            "backgroundHex": "111111"
+          }
+        }
+      },
+      "duration": 5,
+      "showsTitle": true,
+      "transition": {
+        "style": "push",
+        "edge": "top",
+        "duration": 0.4,
+        "curve": "elastic"
+      }
+    }
+  ]
+}

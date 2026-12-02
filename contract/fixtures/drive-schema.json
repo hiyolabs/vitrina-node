@@ -1,0 +1,46 @@
+{
+  "fileFields" : "id,name,version,trashed,appProperties",
+  "folderMarker" : "root",
+  "folderMimeType" : "application\/vnd.google-apps.folder",
+  "folderName" : "Vitrina",
+  "folderQuery" : "mimeType = 'application\/vnd.google-apps.folder' and appProperties has { key='vitrina' and value='root' } and trashed = false",
+  "ignoredNames" : [
+    "Vitrina",
+    "1B2C3D4E-5F60-4718-9A2B-3C4D5E6F7081.jpeg",
+    "slide-5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11.json",
+    "screen-5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11.txt",
+    "screen-not-a-uuid.json"
+  ],
+  "manifestMarker" : "manifest",
+  "manifestQuery" : "appProperties has { key='vitrina' and value='manifest' } and trashed = false",
+  "markerKey" : "vitrina",
+  "mediaMarker" : "media",
+  "names" : [
+    {
+      "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "kind" : "screen",
+      "name" : "screen-5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11.json"
+    },
+    {
+      "id" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+      "kind" : "playlist",
+      "name" : "playlist-8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560.json"
+    },
+    {
+      "id" : "1B2C3D4E-5F60-4718-9A2B-3C4D5E6F7081",
+      "kind" : "asset",
+      "name" : "asset-1B2C3D4E-5F60-4718-9A2B-3C4D5E6F7081.json"
+    },
+    {
+      "id" : "4E5F6071-8293-4A41-8D5E-6F708192A3B4",
+      "kind" : "group",
+      "name" : "group-4E5F6071-8293-4A41-8D5E-6F708192A3B4.json"
+    },
+    {
+      "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "kind" : "status",
+      "name" : "status-5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11.json"
+    }
+  ],
+  "space" : "drive"
+}

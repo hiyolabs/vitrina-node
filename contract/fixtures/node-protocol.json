@@ -1,0 +1,75 @@
+{
+  "apiBasePath" : "\/api\/v1",
+  "approvalModes" : [
+    "code",
+    "console"
+  ],
+  "certCommonName" : "vitrina-node",
+  "defaultPort" : 47820,
+  "endpoints" : {
+    "health" : "GET \/api\/v1\/health",
+    "mediaDelete" : "DELETE \/api\/v1\/media\/{id}",
+    "mediaGet" : "GET \/api\/v1\/media\/{id}",
+    "mediaPut" : "PUT \/api\/v1\/media\/{id}",
+    "orderBoardGet" : "GET \/api\/v1\/order-board\/{pointID}",
+    "recordDelete" : "DELETE \/api\/v1\/manifest\/{kind}\/{id}",
+    "recordPut" : "PUT \/api\/v1\/manifest\/{kind}\/{id}",
+    "snapshot" : "GET \/api\/v1\/snapshot"
+  },
+  "headers" : {
+    "authorization" : "Authorization",
+    "contentSHA256" : "X-Vitrina-SHA256",
+    "deviceID" : "X-Vitrina-Device",
+    "etag" : "ETag",
+    "fileExtension" : "X-Vitrina-Ext",
+    "ifMatch" : "If-Match",
+    "revision" : "X-Vitrina-Revision"
+  },
+  "manifestKinds" : [
+    "screen",
+    "playlist",
+    "asset",
+    "group",
+    "status"
+  ],
+  "maxManifestBytes" : 4194304,
+  "orderBoardDefaultIdleDelaySeconds" : 15,
+  "orderBoardOfflineTimeoutSeconds" : 30,
+  "orderBoardUnavailableIssue" : "orderBoardUnavailable",
+  "pairingCodeLength" : 6,
+  "pingIntervalSeconds" : 15,
+  "protocolVersion" : 1,
+  "roles" : [
+    "panel",
+    "player"
+  ],
+  "serviceType" : "_vitrina-node._tcp",
+  "shortFingerprintLength" : 8,
+  "silenceTimeoutSeconds" : 45,
+  "txtKeys" : [
+    "fp",
+    "host",
+    "port",
+    "v",
+    "name",
+    "ver",
+    "approval",
+    "bufet"
+  ],
+  "wsClientTypes" : [
+    "pair",
+    "request_pair",
+    "hello",
+    "ping"
+  ],
+  "wsPath" : "\/ws",
+  "wsServerTypes" : [
+    "paired",
+    "welcome",
+    "refused",
+    "manifest_changed",
+    "status_changed",
+    "order_board_changed",
+    "pong"
+  ]
+}

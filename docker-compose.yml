@@ -1,0 +1,15 @@
+services:
+  vitrina-node:
+    build: .
+    container_name: vitrina-node
+    restart: unless-stopped
+    ports:
+      - "47820:47820"
+    volumes:
+      - vitrina-data:/data
+    # On Linux, uncomment the line below (and remove `ports`) so Bonjour/mDNS
+    # automatic discovery works directly on your LAN:
+    # network_mode: host
+
+volumes:
+  vitrina-data:

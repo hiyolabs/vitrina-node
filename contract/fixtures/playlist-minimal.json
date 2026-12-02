@@ -1,0 +1,13 @@
+{
+  "defaultTransition" : {
+    "curve" : "easeInOut",
+    "duration" : 0.6,
+    "edge" : "trailing",
+    "style" : "fade"
+  },
+  "id" : "9A3B7C25-4D58-4F0E-81B6-82D3E4F5A671",
+  "name" : "Empty",
+  "slides" : [
+
+  ]
+}

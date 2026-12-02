@@ -1,0 +1,13 @@
+{
+  "id": "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+  "name": "Выдача",
+  "pairingState": "paired",
+  "orderBoard": {
+    "isEnabled": true,
+    "mode": "split",
+    "idleDelaySeconds": 20,
+    "pointID": 48679,
+    "showClock": true
+  },
+  "futureFlag": "ok"
+}

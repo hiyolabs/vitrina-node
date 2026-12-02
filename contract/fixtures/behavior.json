@@ -1,0 +1,40 @@
+{
+  "backgroundVolumeDefault" : 0.6,
+  "defaultTransition" : {
+    "curve" : "easeInOut",
+    "duration" : 0.6,
+    "edge" : "trailing",
+    "style" : "fade"
+  },
+  "drivePollSeconds" : 60,
+  "duckingFactor" : 0.15,
+  "identifyDisplaySeconds" : 10,
+  "identifyWindowSeconds" : 90,
+  "mediaByteLimit" : {
+    "image" : 52428800,
+    "video" : 524288000
+  },
+  "musicDuckSeconds" : 0.8,
+  "musicFadeInSeconds" : 2,
+  "musicUnduckSeconds" : 1.5,
+  "pairingCodeAlphabet" : "ABCDEFGHJKLMNPQRSTUVWXYZ23456789",
+  "pairingCodeLength" : 6,
+  "reconnectInitialSeconds" : 2,
+  "reconnectMaximumSeconds" : 60,
+  "slideDurationSeconds" : {
+    "default" : 5,
+    "max" : 120,
+    "min" : 1
+  },
+  "transitionDurationSeconds" : {
+    "default" : 0.6,
+    "max" : 3,
+    "min" : 0.1
+  },
+  "wallCar" : {
+    "carPixels" : 44,
+    "orderTestSeconds" : 120,
+    "pixelPerWidth" : 0.007291666666666667,
+    "secondsPerScreen" : 3
+  }
+}

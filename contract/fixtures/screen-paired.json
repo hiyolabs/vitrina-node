@@ -1,0 +1,15 @@
+{
+  "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+  "identifyUntil" : 812971890.25,
+  "lastSeenAt" : 812971800.25,
+  "name" : "Витрина у входа",
+  "orderBoard" : {
+    "idleDelaySeconds" : 15,
+    "isEnabled" : true,
+    "mode" : "switch",
+    "pointID" : 48679
+  },
+  "pairingState" : "paired",
+  "playlistID" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+  "rotation" : 90
+}

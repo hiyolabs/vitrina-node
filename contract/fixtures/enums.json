@@ -1,0 +1,48 @@
+{
+  "guestBoardState" : [
+    "active",
+    "idle"
+  ],
+  "mediaFillMode" : [
+    "fill",
+    "fit"
+  ],
+  "mediaKind" : [
+    "image",
+    "video"
+  ],
+  "orderBoardMode" : [
+    "switch"
+  ],
+  "pairingState" : [
+    "pending",
+    "paired"
+  ],
+  "syncBackend" : [
+    "local",
+    "cloudKit",
+    "googleDrive",
+    "localNode"
+  ],
+  "transitionCurve" : [
+    "linear",
+    "easeIn",
+    "easeOut",
+    "easeInOut",
+    "spring"
+  ],
+  "transitionEdge" : [
+    "leading",
+    "trailing",
+    "top",
+    "bottom"
+  ],
+  "transitionStyle" : [
+    "none",
+    "fade",
+    "scale",
+    "push",
+    "slide",
+    "blur"
+  ]
+}

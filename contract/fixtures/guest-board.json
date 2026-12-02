@@ -1,0 +1,18 @@
+{
+  "cooking" : [
+    {
+      "number" : "102"
+    }
+  ],
+  "pointID" : 48679,
+  "ready" : [
+    {
+      "number" : "101",
+      "pickupSlot" : "A2"
+    }
+  ],
+  "revision" : 42,
+  "sourceConnected" : true,
+  "state" : "active",
+  "updatedAt" : 812971800.25
+}

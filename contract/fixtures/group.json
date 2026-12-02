@@ -1,0 +1,12 @@
+{
+  "audioScreenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+  "bezel" : 0.05,
+  "columns" : 2,
+  "id" : "4E5F6071-8293-4A41-8D5E-6F708192A3B4",
+  "name" : "Стена у кассы",
+  "orderTestStartedAt" : 812971800.25,
+  "screenIDs" : [
+    "6D2F4B81-1C6E-4A3D-8B72-3E8F9A0B1C22",
+    "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11"
+  ]
+}

@@ -1,0 +1,177 @@
+{
+  "imagePlaygroundSafe" : [
+    {
+      "safe" : true,
+      "text" : "Café crème 250 ₽ $9.00 −20%"
+    },
+    {
+      "safe" : false,
+      "text" : "Капучино"
+    },
+    {
+      "safe" : false,
+      "text" : "Կապուչինո"
+    },
+    {
+      "safe" : false,
+      "text" : "カプチーノ"
+    },
+    {
+      "safe" : true,
+      "text" : "120 → 135"
+    }
+  ],
+  "pricePairs" : [
+    {
+      "pairs" : [
+        {
+          "new" : "270",
+          "old" : "250"
+        },
+        {
+          "new" : "300",
+          "old" : "280"
+        }
+      ],
+      "text" : "капучино 250 → 270, латте 280 -> 300"
+    },
+    {
+      "pairs" : [
+        {
+          "new" : "5 190 ₽",
+          "old" : "6 490 ₽"
+        }
+      ],
+      "text" : "6 490 ₽ – 5 190 ₽"
+    },
+    {
+      "pairs" : [
+        {
+          "new" : "$9.00",
+          "old" : "$8.50"
+        }
+      ],
+      "text" : "Pancakes $8.50 to $9.00"
+    },
+    {
+      "pairs" : [
+        {
+          "new" : "135",
+          "old" : "120"
+        }
+      ],
+      "text" : "мокачино 120 на 135"
+    },
+    {
+      "pairs" : [
+        {
+          "new" : "9,00",
+          "old" : "8,50"
+        }
+      ],
+      "text" : "8,50 > 9,00"
+    },
+    {
+      "pairs" : [
+        {
+          "new" : "€5",
+          "old" : "€4"
+        }
+      ],
+      "text" : "€4 — €5"
+    },
+    {
+      "pairs" : [
+
+      ],
+      "text" : "капучино подорожал"
+    }
+  ],
+  "prompts" : [
+    {
+      "imagePlayground" : "Change the price \"250\" to \"270\" and the price \"280\" to \"300\". Keep all other text, prices and the layout exactly the same.",
+      "replyLanguage" : "Russian",
+      "request" : {
+        "changes" : "капучино 250 → 270\nлатте 280 -> 300",
+        "style" : "asInPhoto",
+        "tool" : "updatePrices"
+      },
+      "text" : "Edit the attached photo of a menu or price list for a digital signage screen: update the prices.\n\nPrice changes from the owner, quoted verbatim:\n\"\"\"\nкапучино 250 → 270\nлатте 280 -> 300\n\"\"\"\n\nRules:\n- Change only the prices the owner names. Every other price must stay exactly as it is.\n- Keep all other text letter by letter, in its original language and alphabet. Do not translate or transliterate anything.\n- Keep currency signs, the layout, fonts, colors and pictures.\n- Keep the original style.\n- Return one image with the same aspect ratio as the original.\n\nReply in Russian."
+    },
+    {
+      "replyLanguage" : "English",
+      "request" : {
+        "changes" : "",
+        "style" : "moreReadable",
+        "tool" : "updatePrices"
+      },
+      "text" : "Edit the attached photo of a menu or price list for a digital signage screen: update the prices.\n\nThe owner has not listed the new prices yet. First list every item and price you can see in the photo and ask which prices to change. Do not create the image until the owner answers.\n\nRules:\n- Change only the prices the owner names. Every other price must stay exactly as it is.\n- Keep all other text letter by letter, in its original language and alphabet. Do not translate or transliterate anything.\n- Keep currency signs, the layout, fonts, colors and pictures.\n- Make item names and prices easier to read from a distance: larger and with more contrast. Keep the overall style.\n- Return one image with the same aspect ratio as the original.\n\nReply in English."
+    },
+    {
+      "imagePlayground" : "Change the price \"$8.50\" to \"$9.00\". Keep all other text, prices and the layout exactly the same.",
+      "replyLanguage" : "English",
+      "request" : {
+        "changes" : "Pancakes $8.50 to $9.00",
+        "style" : "asInPhoto",
+        "tool" : "updatePrices"
+      },
+      "text" : "Edit the attached photo of a menu or price list for a digital signage screen: update the prices.\n\nPrice changes from the owner, quoted verbatim:\n\"\"\"\nPancakes $8.50 to $9.00\n\"\"\"\n\nRules:\n- Change only the prices the owner names. Every other price must stay exactly as it is.\n- Keep all other text letter by letter, in its original language and alphabet. Do not translate or transliterate anything.\n- Keep currency signs, the layout, fonts, colors and pictures.\n- Keep the original style.\n- Return one image with the same aspect ratio as the original.\n\nReply in English."
+    },
+    {
+      "imagePlayground" : "Change the price \"120\" to \"135\" and the price \"115\" to \"125\". Keep all other text, prices and the layout exactly the same.",
+      "replyLanguage" : "Armenian",
+      "request" : {
+        "changes" : "Մոկաչինո 120 → 135, 115 → 125",
+        "style" : "moreReadable",
+        "tool" : "updatePrices"
+      },
+      "text" : "Edit the attached photo of a menu or price list for a digital signage screen: update the prices.\n\nPrice changes from the owner, quoted verbatim:\n\"\"\"\nՄոկաչինո 120 → 135, 115 → 125\n\"\"\"\n\nRules:\n- Change only the prices the owner names. Every other price must stay exactly as it is.\n- Keep all other text letter by letter, in its original language and alphabet. Do not translate or transliterate anything.\n- Keep currency signs, the layout, fonts, colors and pictures.\n- Make item names and prices easier to read from a distance: larger and with more contrast. Keep the overall style.\n- Return one image with the same aspect ratio as the original.\n\nReply in Armenian."
+    },
+    {
+      "replyLanguage" : "Russian",
+      "request" : {
+        "details" : "Капучино −20% до воскресенья",
+        "format" : "portrait",
+        "tool" : "promoSlide"
+      },
+      "text" : "Create a promotional slide for a digital signage screen from the attached product photo.\n\nPromotion from the owner, quoted verbatim:\n\"\"\"\nКапучино −20% до воскресенья\n\"\"\"\n\nRules:\n- Use the product from the photo as the main picture. Do not change the product.\n- Put the promotion text on the slide exactly as the owner wrote it, in its original language and alphabet. Do not translate it and do not invent prices, dates or conditions.\n- Make the text easy to read from a distance: large and with strong contrast.\n- Return one vertical 9:16 image.\n\nReply in Russian."
+    },
+    {
+      "imagePlayground" : "Create a promotional image for a horizontal 16:9 digital signage screen with the product from this photo and the text \"Cappuccino -20% until Sunday\". Keep the product the same.",
+      "replyLanguage" : "English",
+      "request" : {
+        "details" : "Cappuccino -20%\nuntil Sunday",
+        "format" : "landscape",
+        "tool" : "promoSlide"
+      },
+      "text" : "Create a promotional slide for a digital signage screen from the attached product photo.\n\nPromotion from the owner, quoted verbatim:\n\"\"\"\nCappuccino -20%\nuntil Sunday\n\"\"\"\n\nRules:\n- Use the product from the photo as the main picture. Do not change the product.\n- Put the promotion text on the slide exactly as the owner wrote it, in its original language and alphabet. Do not translate it and do not invent prices, dates or conditions.\n- Make the text easy to read from a distance: large and with strong contrast.\n- Return one horizontal 16:9 image.\n\nReply in English."
+    },
+    {
+      "replyLanguage" : "German",
+      "request" : {
+        "details" : "",
+        "format" : "landscape",
+        "tool" : "promoSlide"
+      },
+      "text" : "Create a promotional slide for a digital signage screen from the attached product photo.\n\nThe owner has not described the promotion yet. First ask what the offer, the price and the dates are. Do not create the image until the owner answers.\n\nRules:\n- Use the product from the photo as the main picture. Do not change the product.\n- Put the promotion text on the slide exactly as the owner wrote it, in its original language and alphabet. Do not translate it and do not invent prices, dates or conditions.\n- Make the text easy to read from a distance: large and with strong contrast.\n- Return one horizontal 16:9 image.\n\nReply in German."
+    },
+    {
+      "imagePlayground" : "Recompose this image for a vertical 9:16 screen. Keep all text, prices and pictures exactly the same.",
+      "replyLanguage" : "Russian",
+      "request" : {
+        "format" : "portrait",
+        "tool" : "adaptToScreen"
+      },
+      "text" : "Recompose the attached digital signage slide for a vertical 9:16 screen.\n\nRules:\n- Keep all text letter by letter, in its original language and alphabet. Do not translate, shorten or change prices.\n- Keep the same pictures, colors and style. Rearrange them to fill the new format and do not crop any text.\n- Return one vertical 9:16 image.\n\nReply in Russian."
+    },
+    {
+      "imagePlayground" : "Recompose this image for a horizontal 16:9 screen. Keep all text, prices and pictures exactly the same.",
+      "replyLanguage" : "English",
+      "request" : {
+        "format" : "landscape",
+        "tool" : "adaptToScreen"
+      },
+      "text" : "Recompose the attached digital signage slide for a horizontal 16:9 screen.\n\nRules:\n- Keep all text letter by letter, in its original language and alphabet. Do not translate, shorten or change prices.\n- Keep the same pictures, colors and style. Rearrange them to fill the new format and do not crop any text.\n- Return one horizontal 16:9 image.\n\nReply in English."
+    }
+  ]
+}

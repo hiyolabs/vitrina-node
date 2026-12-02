@@ -1,0 +1,230 @@
+{
+  "duplicateFiles" : [
+    {
+      "a" : "1abc",
+      "b" : "1AbC",
+      "canonical" : "1AbC"
+    },
+    {
+      "a" : "1_xyz",
+      "b" : "1-xyz",
+      "canonical" : "1-xyz"
+    },
+    {
+      "a" : "1a00",
+      "b" : "1Zz9",
+      "canonical" : "1Zz9"
+    },
+    {
+      "a" : "1abcd",
+      "b" : "1abc",
+      "canonical" : "1abc"
+    }
+  ],
+  "screens" : [
+    {
+      "local" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "lastSeenAt" : 812971800.25,
+        "name" : "Android TV",
+        "pairingCode" : "AB3K9Z",
+        "pairingState" : "pending"
+      },
+      "rule" : "server paired beats local pending",
+      "server" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "identifyUntil" : 812971890.25,
+        "lastSeenAt" : 812971800.25,
+        "name" : "Витрина у входа",
+        "orderBoard" : {
+          "idleDelaySeconds" : 15,
+          "isEnabled" : true,
+          "mode" : "switch",
+          "pointID" : 48679
+        },
+        "pairingState" : "paired",
+        "playlistID" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+        "rotation" : 90
+      },
+      "winner" : "server"
+    },
+    {
+      "local" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "identifyUntil" : 812971890.25,
+        "lastSeenAt" : 812971800.25,
+        "name" : "Витрина у входа",
+        "orderBoard" : {
+          "idleDelaySeconds" : 15,
+          "isEnabled" : true,
+          "mode" : "switch",
+          "pointID" : 48679
+        },
+        "pairingState" : "paired",
+        "playlistID" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+        "rotation" : 90
+      },
+      "rule" : "local paired beats server pending",
+      "server" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "lastSeenAt" : 812971800.25,
+        "name" : "Android TV",
+        "pairingCode" : "AB3K9Z",
+        "pairingState" : "pending"
+      },
+      "winner" : "local"
+    },
+    {
+      "local" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "identifyUntil" : 812971890.25,
+        "lastSeenAt" : 812971800.25,
+        "name" : "Витрина в зале",
+        "orderBoard" : {
+          "idleDelaySeconds" : 15,
+          "isEnabled" : true,
+          "mode" : "switch",
+          "pointID" : 48679
+        },
+        "pairingState" : "paired",
+        "playlistID" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+        "rotation" : 90
+      },
+      "rule" : "both paired: local edit wins",
+      "server" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "identifyUntil" : 812971890.25,
+        "lastSeenAt" : 812971800.25,
+        "name" : "Витрина у входа",
+        "orderBoard" : {
+          "idleDelaySeconds" : 15,
+          "isEnabled" : true,
+          "mode" : "switch",
+          "pointID" : 48679
+        },
+        "pairingState" : "paired",
+        "playlistID" : "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+        "rotation" : 90
+      },
+      "winner" : "local"
+    },
+    {
+      "local" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "lastSeenAt" : 812971800.25,
+        "name" : "Android TV",
+        "pairingCode" : "AB3K9Z",
+        "pairingState" : "pending"
+      },
+      "rule" : "both pending: local edit wins",
+      "server" : {
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "lastSeenAt" : 812971800.25,
+        "name" : "Android TV",
+        "pairingCode" : "AB3K9Z",
+        "pairingState" : "pending"
+      },
+      "winner" : "local"
+    }
+  ],
+  "sharedScreens" : [
+    {
+      "groups" : [
+        {
+          "audioScreenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+          "bezel" : 0.05,
+          "columns" : 2,
+          "id" : "4E5F6071-8293-4A41-8D5E-6F708192A3B4",
+          "name" : "Стена у кассы",
+          "orderTestStartedAt" : 812971800.25,
+          "screenIDs" : [
+            "6D2F4B81-1C6E-4A3D-8B72-3E8F9A0B1C22",
+            "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11"
+          ]
+        },
+        {
+          "id" : "0A1B2C3D-4E5F-4061-8273-8495A6B7C8D9",
+          "name" : "Касса",
+          "screenIDs" : [
+            "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11"
+          ]
+        }
+      ],
+      "rule" : "screen in two groups belongs to the group with the smaller id",
+      "screenID" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+      "winner" : "0A1B2C3D-4E5F-4061-8273-8495A6B7C8D9"
+    }
+  ],
+  "statuses" : [
+    {
+      "local" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "issue" : "mediaUnavailable",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971740.25
+      },
+      "rule" : "newer updatedAt wins: server",
+      "server" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971860.25
+      },
+      "winner" : "server"
+    },
+    {
+      "local" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971860.25
+      },
+      "rule" : "newer updatedAt wins: local",
+      "server" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "issue" : "mediaUnavailable",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971740.25
+      },
+      "winner" : "local"
+    },
+    {
+      "local" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "issue" : "mediaUnavailable",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971800.25
+      },
+      "rule" : "equal updatedAt: server wins",
+      "server" : {
+        "appVersion" : "1.4.0",
+        "decodesUltraHD" : true,
+        "displayHeight" : 2160,
+        "displayWidth" : 3840,
+        "id" : "5C1E3A70-0B5D-4F2C-9A61-2D7E8F904A11",
+        "issue" : "mediaUnavailable",
+        "model" : "AppleTV14,1",
+        "updatedAt" : 812971800.25
+      },
+      "winner" : "server"
+    }
+  ]
+}

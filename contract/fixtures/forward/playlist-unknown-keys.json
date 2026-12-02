@@ -1,0 +1,29 @@
+{
+  "id": "8F2A6B14-3C47-4E9D-B0A5-71C2D3E4F560",
+  "name": "Из будущей версии",
+  "schedule": { "from": "09:00", "to": "21:00" },
+  "defaultTransition": {
+    "style": "fade",
+    "edge": "trailing",
+    "duration": 0.6,
+    "curve": "easeInOut",
+    "intensity": 0.5
+  },
+  "slides": [
+    {
+      "id": "6C1D6D3E-9C4C-4C3D-9E6E-2E5B2C1D6D3E",
+      "title": "Новое поле у слайда",
+      "content": { "color": { "hex": "3E7BFA", "gradientTo": "E5484D" } },
+      "duration": 5,
+      "matchesMediaDuration": false,
+      "showsTitle": true,
+      "captionStyle": "large"
+    }
+  ],
+  "backgroundAudio": {
+    "streamURL": "https:\/\/radio.example.com\/live",
+    "volume": 0.5,
+    "isEnabled": false,
+    "crossfade": 3
+  }
+}
